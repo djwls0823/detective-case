@@ -49,7 +49,6 @@
 | API Documentation | Springdoc OpenAPI (Swagger UI) |
 | Build Tool | Gradle |
 | Utility | Lombok |
-| Test | JUnit 5 |
 
 ## 아키텍처
 
